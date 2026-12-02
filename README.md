@@ -1,65 +1,59 @@
-#
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Angular+%7C+Vue+%7C+Spring;AI+Enthusiast;Ubuntu+User" />
-</p>
+# 👋 Salut, je suis Djonmaila Pythagore
 
----
+**Développeur Full-Stack Java / Angular · Étudiant en Licence 3 Informatique · Formateur**
 
-# 👋 Hi, I'm Djonmaila Pythagore
+📍 Douala, Cameroun · 🎓 Université de Douala
 
-🎓 Computer Science Student  
-💻 Full Stack Developer  
-🧠 Interested in AI & System Design  
-🐧 Ubuntu User  
+</div>
 
 ---
 
-## 🚀 About Me
+## 🧑‍💻 À propos
 
-- 🔭 Currently working on Web & AI projects  
-- 🌱 Learning Advanced Angular & Machine Learning  
-- 💡 I love building things from scratch  
-- ⚡ Fun fact: I prefer coding everything myself  
+- 🎓 Étudiant en 3ᵉ année d'informatique (Licence 3) à l'Université de Douala
+- 🛠️ Développeur full-stack : **Spring Boot** côté back, **Angular** côté front
+- 🌐 Passionné par les réseaux et l'infrastructure (Cisco, GNS3, virtualisation)
+- 📚 Je conçois aussi des supports de cours techniques en français
+- 🔭 En ce moment : j'approfondis la sécurité réseau et l'automatisation
 
----
+## 🧰 Technologies
 
-### 🏆 Mes Trophées GitHub
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=djonmaila&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+## 📊 Statistiques GitHub
 
----
+<div align="center">
 
-## 🛠️ Tech Stack
+![Stats](https://github-readme-stats.vercel.app/api?username=djonmaila&show_icons=true&theme=tokyonight&hide_border=true)
+![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=djonmaila&layout=compact&theme=tokyonight&hide_border=true)
 
-### Frontend
-![Angular](https://img.shields.io/badge/Angular-red?style=for-the-badge&logo=angular)
-![Vue](https://img.shields.io/badge/Vue.js-green?style=for-the-badge&logo=vue.js)
-![jQuery](https://img.shields.io/badge/jQuery-blue?style=for-the-badge&logo=jquery)
+</div>
 
-### Backend
-![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)
-![Spring](https://img.shields.io/badge/Spring-green?style=for-the-badge&logo=spring)
+## 🏆 Trophées
 
-### Database
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
+<div align="center">
 
----
+![Trophées](https://github-profile-trophy.vercel.app/?username=djonmaila&theme=onedark&no-frame=true&row=1&column=7)
 
-## 📊 GitHub Stats
+</div>
 
-![Stats](https://github-readme-stats.vercel.app/api?username=djonmaila&show_icons=true&theme=tokyonight&count_private=true)
+## 📫 Me contacter
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=djonmaila&layout=compact&theme=tokyonight)
-
----
-
-## 🔥 Streak Stats
-
-![GitHub Streak](https://streak-stats.demolab.com?user=djonmaila&theme=tokyonight)
+- GitHub : [@djonmaila](https://github.com/djonmaila)
 
 ---
 
-## 📫 Connect With Me
+<div align="center">
 
-- 📧 Email: djonmailapythagore@gmail.com
+⭐ N'hésite pas à laisser une étoile sur mes projets s'ils t'ont été utiles !
+
+</div>
